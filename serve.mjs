@@ -1,4 +1,4 @@
-// Local preview that mimics GitHub Pages' clean addresses and 404 page.
+// Local preview that mimics Vercel's clean addresses and 404 page.
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
